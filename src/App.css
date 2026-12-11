@@ -1,0 +1,126 @@
+.container {
+  max-width: 720px;
+  margin: 30px auto;
+  padding: 20px;
+  font-family: sans-serif;
+  background: #f8fafc;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.title {
+  margin-top: 0;
+  color: #0f172a;
+}
+
+.form-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.input,
+.select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  font-size: 14px;
+}
+
+.input {
+  flex: 1;
+  min-width: 160px;
+}
+
+.input-age {
+  flex: 0 0 90px;
+  min-width: 90px;
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid #e2e8f0;
+  margin: 18px 0;
+}
+
+.list {
+  display: grid;
+  gap: 12px;
+}
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  background: #ffffff;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+}
+
+.card-name {
+  margin: 0 0 4px 0;
+  color: #1e293b;
+}
+
+.card-info {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-add {
+  padding: 10px 18px;
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.btn-edit {
+  background: #f1f5f9;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
+}
+
+.btn-delete {
+  background: #ef4444;
+  color: #ffffff;
+}
+
+.edit-box {
+  margin-top: 22px;
+  padding: 16px;
+  background: #eff6ff;
+  border-radius: 10px;
+  border: 1px solid #bfdbfe;
+}
+
+.edit-title {
+  margin-top: 0;
+  color: #1e3a8a;
+}
+
+.btn-save {
+  padding: 10px 16px;
+  background: #16a34a;
+  color: #ffffff;
+}
+
+.btn-cancel {
+  padding: 10px 16px;
+  background: #ffffff;
+  color: #334155;
+  border: 1px solid #cbd5e1;
+}
